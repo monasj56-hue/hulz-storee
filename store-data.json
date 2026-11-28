@@ -167,7 +167,14 @@
     "M1887",
     "Desert Eagle"
   ],
-  "testimonials": [],
+  "testimonials": [
+    {
+      "id": 1795833677957,
+      "type": "video",
+      "url": "https://files.catbox.moe/l509es.mp4",
+      "caption": "Testimoni"
+    }
+  ],
   "reviews": [
     {
       "name": "RYU•XITERZ⚡",
