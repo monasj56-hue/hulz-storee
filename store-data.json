@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795906760957,
+  "updatedAt": 1795906914172,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -80,6 +80,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/18tSBCqjSJnRLnNMVNa6kMU3zxK2tnvk4"
+    },
+    {
+      "id": 1795906914172,
+      "category": "File Free Fire",
+      "name": "YULUX V3",
+      "price": 16000,
+      "image": "https://files.catbox.moe/ooo0zh.jpg",
+      "badge": "Baru",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1EIf36yy3N9aKts-R-tbfQHvmjS-Iw62N"
     }
   ],
   "customSlots": [
