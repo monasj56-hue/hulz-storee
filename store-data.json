@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907444739,
+  "updatedAt": 1795907494910,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -152,6 +152,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1LEQq4lUku-8xm-YUIwxzYYiwqI8Z5gU1"
+    },
+    {
+      "id": 1795907494910,
+      "category": "File Free Fire",
+      "name": "Aim head v4",
+      "price": 25000,
+      "image": "https://files.catbox.moe/m5iahh.jpg",
+      "badge": "Terlaris",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1yZbGMkJymm8OeltX8x5DAjnwVXFNkVYP"
     }
   ],
   "customSlots": [
