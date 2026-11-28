@@ -6,20 +6,7 @@
     "type": "image",
     "url": "https://files.catbox.moe/oq56gk.jpg"
   },
-  "banners": [
-    {
-      "id": 1795833376965,
-      "image": "https://files.catbox.moe/gklpe0.jpg"
-    },
-    {
-      "id": 1795833384476,
-      "image": "https://files.catbox.moe/o9odv9.jpg"
-    },
-    {
-      "id": 1795833389362,
-      "image": "https://files.catbox.moe/zarhvr.jpg"
-    }
-  ],
+  "banners": [],
   "playlist": [
     {
       "id": 1795834496395,
