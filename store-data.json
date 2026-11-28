@@ -185,6 +185,12 @@
   ],
   "testimonials": [
     {
+      "id": 1795881755433,
+      "type": "image",
+      "url": "https://imglink.cc/cdn/UN7nKugAe9.jpg",
+      "caption": "Testimoni"
+    },
+    {
       "id": 1795834239289,
       "type": "image",
       "url": "https://files.catbox.moe/nmq3x7.jpg",
