@@ -20,7 +20,13 @@
       "image": "https://files.catbox.moe/zarhvr.jpg"
     }
   ],
-  "playlist": [],
+  "playlist": [
+    {
+      "id": 1795834446344,
+      "title": "LAGU 1",
+      "url": "https://files.catbox.moe/asf4wp.mp3"
+    }
+  ],
   "products": [
     {
       "id": 1,
