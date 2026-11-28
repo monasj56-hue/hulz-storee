@@ -6,6 +6,12 @@
     "type": "image",
     "url": "https://files.catbox.moe/oq56gk.jpg"
   },
+  "banners": [
+    {
+      "id": 1795833349241,
+      "image": "https://files.catbox.moe/gklpe0.jpg"
+    }
+  ],
   "playlist": [],
   "products": [
     {
@@ -41,54 +47,108 @@
       "id": "baju",
       "label": "Baju",
       "options": [
-        "Kaos Polos",
-        "Hoodie Hitam",
-        "Jaket Neon"
+        {
+          "name": "Kaos Polos",
+          "image": ""
+        },
+        {
+          "name": "Hoodie Hitam",
+          "image": ""
+        },
+        {
+          "name": "Jaket Neon",
+          "image": ""
+        }
       ]
     },
     {
       "id": "celana",
       "label": "Celana",
       "options": [
-        "Cargo Hitam",
-        "Jogger Abu",
-        "Jeans"
+        {
+          "name": "Cargo Hitam",
+          "image": ""
+        },
+        {
+          "name": "Jogger Abu",
+          "image": ""
+        },
+        {
+          "name": "Jeans",
+          "image": ""
+        }
       ]
     },
     {
       "id": "kepala",
       "label": "Kepala",
       "options": [
-        "Bandana",
-        "Topi",
-        "Kacamata"
+        {
+          "name": "Bandana",
+          "image": ""
+        },
+        {
+          "name": "Topi",
+          "image": ""
+        },
+        {
+          "name": "Kacamata",
+          "image": ""
+        }
       ]
     },
     {
       "id": "makeup",
       "label": "Makeup",
       "options": [
-        "Natural",
-        "Cyber",
-        "Clean"
+        {
+          "name": "Natural",
+          "image": ""
+        },
+        {
+          "name": "Cyber",
+          "image": ""
+        },
+        {
+          "name": "Clean",
+          "image": ""
+        }
       ]
     },
     {
       "id": "sepatu",
       "label": "Sepatu",
       "options": [
-        "Sneakers",
-        "Boots",
-        "Running"
+        {
+          "name": "Sneakers",
+          "image": ""
+        },
+        {
+          "name": "Boots",
+          "image": ""
+        },
+        {
+          "name": "Running",
+          "image": ""
+        }
       ]
     },
     {
       "id": "karakter",
       "label": "Karakter",
       "options": [
-        "Ignis",
-        "Alok Awak",
-        "Kelly"
+        {
+          "name": "Ignis",
+          "image": ""
+        },
+        {
+          "name": "Alok Awak",
+          "image": ""
+        },
+        {
+          "name": "Kelly",
+          "image": ""
+        }
       ]
     }
   ],
