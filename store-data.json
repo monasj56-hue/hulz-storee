@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907826335,
+  "updatedAt": 1795907892377,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -176,6 +176,30 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1Fu22Ptk0Bkf-btgb2mFf7C0DYMghnCjM"
+    },
+    {
+      "id": 1795907865448,
+      "category": "File Free Fire",
+      "name": "Aim bot v3",
+      "price": 17000,
+      "image": "https://files.catbox.moe/lx0ehp.jpg",
+      "badge": "",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1aqR2VvIsEAwPmWcTjtCD_bw5igS26aQ-"
+    },
+    {
+      "id": 1795907892377,
+      "category": "File Free Fire",
+      "name": "Aim bot v4",
+      "price": 25000,
+      "image": "https://files.catbox.moe/lx0ehp.jpg",
+      "badge": "",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1OcSESPZpeTc-mYNpMQz7sPMzWXfmwsfd"
     }
   ],
   "customSlots": [
