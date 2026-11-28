@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795906568856,
+  "updatedAt": 1795906760957,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -68,7 +68,20 @@
       "url": "https://files.catbox.moe/azhrq3.mp3"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "id": 1795906760957,
+      "category": "File Free Fire",
+      "name": "YULUX V4",
+      "price": 20000,
+      "image": "https://files.catbox.moe/qo9p5f.jpg",
+      "badge": "TERLARIS",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/18tSBCqjSJnRLnNMVNa6kMU3zxK2tnvk4"
+    }
+  ],
   "customSlots": [
     {
       "id": "baju",
