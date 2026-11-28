@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795906565741,
+  "updatedAt": 1795906568856,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -68,26 +68,7 @@
       "url": "https://files.catbox.moe/azhrq3.mp3"
     }
   ],
-  "products": [
-    {
-      "id": 2,
-      "category": "Config Custom",
-      "name": "Custom Outfit & Char",
-      "price": 3000,
-      "image": "",
-      "deliverType": "wa",
-      "deliverUrl": ""
-    },
-    {
-      "id": 3,
-      "category": "Config Senjata",
-      "name": "Config Skin Senjata",
-      "price": 15000,
-      "image": "",
-      "deliverType": "wa",
-      "deliverUrl": ""
-    }
-  ],
+  "products": [],
   "customSlots": [
     {
       "id": "baju",
