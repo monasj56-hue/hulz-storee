@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907494910,
+  "updatedAt": 1795907826335,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -164,6 +164,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1yZbGMkJymm8OeltX8x5DAjnwVXFNkVYP"
+    },
+    {
+      "id": 1795907826335,
+      "category": "File Free Fire",
+      "name": "Aim bot v2",
+      "price": 8000,
+      "image": "https://files.catbox.moe/lx0ehp.jpg",
+      "badge": "",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1Fu22Ptk0Bkf-btgb2mFf7C0DYMghnCjM"
     }
   ],
   "customSlots": [
