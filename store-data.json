@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795906519624,
+  "updatedAt": 1795906565741,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -69,15 +69,6 @@
     }
   ],
   "products": [
-    {
-      "id": 1,
-      "category": "File Free Fire",
-      "name": "File Rege HS 2026",
-      "price": 25000,
-      "image": "",
-      "deliverType": "mediafire",
-      "deliverUrl": "https://www.mediafire.com/"
-    },
     {
       "id": 2,
       "category": "Config Custom",
