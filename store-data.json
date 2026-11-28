@@ -6,7 +6,12 @@
     "type": "image",
     "url": "https://files.catbox.moe/oq56gk.jpg"
   },
-  "banners": [],
+  "banners": [
+    {
+      "id": 1795834626740,
+      "image": "https://files.catbox.moe/xw2mc6.jpg"
+    }
+  ],
   "playlist": [
     {
       "id": 1795834496395,
