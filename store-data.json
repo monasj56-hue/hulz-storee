@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907411083,
+  "updatedAt": 1795907444739,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -140,6 +140,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1aqR2VvIsEAwPmWcTjtCD_bw5igS26aQ-"
+    },
+    {
+      "id": 1795907444739,
+      "category": "File Free Fire",
+      "name": "Aim head v3",
+      "price": 15000,
+      "image": "https://files.catbox.moe/m5iahh.jpg",
+      "badge": "",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1LEQq4lUku-8xm-YUIwxzYYiwqI8Z5gU1"
     }
   ],
   "customSlots": [
