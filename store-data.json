@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907182688,
+  "updatedAt": 1795907251530,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -92,6 +92,18 @@
       "flash": false,
       "deliverType": "mediafire",
       "deliverUrl": "https://drive.google.com/drive/folders/1EIf36yy3N9aKts-R-tbfQHvmjS-Iw62N"
+    },
+    {
+      "id": 1795907251530,
+      "category": "File Free Fire",
+      "name": "Yulux v2",
+      "price": 10000,
+      "image": "https://files.catbox.moe/qo9p5f.jpg",
+      "badge": "Baru",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1ByCs6UPXA9u2k5kUnPTxuGXW2B6IzaeR"
     }
   ],
   "customSlots": [
