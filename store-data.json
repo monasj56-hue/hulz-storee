@@ -1,0 +1,110 @@
+{
+  "adminWa": "Wa.me/6288708660521",
+  "adminPin": "2026",
+  "qrisUrl": "https://files.catbox.moe/4khvkk.jpg",
+  "background": {
+    "type": "image",
+    "url": "https://files.catbox.moe/oq56gk.jpg"
+  },
+  "playlist": [],
+  "products": [
+    {
+      "id": 1,
+      "category": "File Free Fire",
+      "name": "File Rege HS 2026",
+      "price": 25000,
+      "image": "",
+      "deliverType": "mediafire",
+      "deliverUrl": "https://www.mediafire.com/"
+    },
+    {
+      "id": 2,
+      "category": "Config Custom",
+      "name": "Custom Outfit & Char",
+      "price": 3000,
+      "image": "",
+      "deliverType": "wa",
+      "deliverUrl": ""
+    },
+    {
+      "id": 3,
+      "category": "Config Senjata",
+      "name": "Config Skin Senjata",
+      "price": 15000,
+      "image": "",
+      "deliverType": "wa",
+      "deliverUrl": ""
+    }
+  ],
+  "customSlots": [
+    {
+      "id": "baju",
+      "label": "Baju",
+      "options": [
+        "Kaos Polos",
+        "Hoodie Hitam",
+        "Jaket Neon"
+      ]
+    },
+    {
+      "id": "celana",
+      "label": "Celana",
+      "options": [
+        "Cargo Hitam",
+        "Jogger Abu",
+        "Jeans"
+      ]
+    },
+    {
+      "id": "kepala",
+      "label": "Kepala",
+      "options": [
+        "Bandana",
+        "Topi",
+        "Kacamata"
+      ]
+    },
+    {
+      "id": "makeup",
+      "label": "Makeup",
+      "options": [
+        "Natural",
+        "Cyber",
+        "Clean"
+      ]
+    },
+    {
+      "id": "sepatu",
+      "label": "Sepatu",
+      "options": [
+        "Sneakers",
+        "Boots",
+        "Running"
+      ]
+    },
+    {
+      "id": "karakter",
+      "label": "Karakter",
+      "options": [
+        "Ignis",
+        "Alok Awak",
+        "Kelly"
+      ]
+    }
+  ],
+  "weaponOptions": [
+    "SG2 OPM",
+    "SG2 Ungu",
+    "MP40 Cobra",
+    "M1887",
+    "Desert Eagle"
+  ],
+  "testimonials": [],
+  "reviews": [
+    {
+      "name": "RYU•XITERZ⚡",
+      "rating": "5/5",
+      "text": "Sesuai kode unik langsung diproses."
+    }
+  ]
+}
