@@ -169,6 +169,12 @@
   ],
   "testimonials": [
     {
+      "id": 1795834228917,
+      "type": "image",
+      "url": "https://files.catbox.moe/lp3960.jpg",
+      "caption": "1"
+    },
+    {
       "id": 1795833774911,
       "type": "video",
       "url": "https://files.catbox.moe/l509es.mp4",
