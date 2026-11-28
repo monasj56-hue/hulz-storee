@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907251530,
+  "updatedAt": 1795907315664,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -104,6 +104,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1ByCs6UPXA9u2k5kUnPTxuGXW2B6IzaeR"
+    },
+    {
+      "id": 1795907315664,
+      "category": "File Free Fire",
+      "name": "Drag lock v1",
+      "price": 7000,
+      "image": "https://files.catbox.moe/ooo0zh.jpg",
+      "badge": "Baru",
+      "salePrice": 0,
+      "flash": false,
+      "deliverType": "gdrive",
+      "deliverUrl": "https://drive.google.com/drive/folders/1hS44zlcNtyb1akank_8avkO5koKlSnnG"
     }
   ],
   "customSlots": [
