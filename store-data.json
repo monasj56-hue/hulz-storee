@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795907892377,
+  "updatedAt": 1796682338115,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -312,13 +312,7 @@
       ]
     }
   ],
-  "weaponOptions": [
-    "SG2 OPM",
-    "SG2 Ungu",
-    "MP40 Cobra",
-    "M1887",
-    "Desert Eagle"
-  ],
+  "weaponOptions": [],
   "testimonials": [
     {
       "id": 1795881968998,
