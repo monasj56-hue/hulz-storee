@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796682338115,
+  "updatedAt": 1796682347223,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -312,7 +312,9 @@
       ]
     }
   ],
-  "weaponOptions": [],
+  "weaponOptions": [
+    "MAMBA KE RIPER"
+  ],
   "testimonials": [
     {
       "id": 1795881968998,
