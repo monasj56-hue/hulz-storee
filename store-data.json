@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796682347223,
+  "updatedAt": 1796682411364,
   "history": [],
   "contact": {
     "waChannel": "https://whatsapp.com/channel/0029VbCDkTt4dTnFzJIfGt2P",
@@ -200,6 +200,18 @@
       "flash": false,
       "deliverType": "gdrive",
       "deliverUrl": "https://drive.google.com/drive/folders/1OcSESPZpeTc-mYNpMQz7sPMzWXfmwsfd"
+    },
+    {
+      "id": 1796682411363,
+      "category": "Config Custom",
+      "name": "MAMBA KE RIPER",
+      "price": 3000,
+      "image": "Reper https://www.mediafire.com/file/bm6jgr48aqndffy/MAMBA+KE+REPPER+NO+EFEK.zip/file  Opm https://www.mediafire.com/file/nlt0ws535ralfen/CONFIG+SG+ICON+SG+OPM.7z/file  Parot https://www.mediafire.com/file/s6wuh7bvd62mz55/CONFIG+SG+MAMBA+KE+PARROT+DAN+ICON+FF+MAX+FF+ORI.zip/file  Trompet https://www.mediafire.com/file/asrjpcjeyshj2ev/MAMBA_TO_TROMPET.zip/file   Lumuy https://www.mediafire.com/file/dbhhartgq4pkgd9/CONFIG+ICON+SG+LUMUT.7z/file?dkey=m84gac16lnf&r=1213  2jt https://www.mediafire.com/file/vsqt19cp01c25f3/CONFIG+ICON+SG+MAMBA+KE+2+JUTA.7z/file  Meteor oren https://www.mediafire.com/file/9v813js72q0cqk6/CONFIG+SG+METEOR+OREN+DARI+MAMBA+FULL+ICON+ORI.zip/file  Meteor abu https://www.mediafire.com/file/ymmb0yfx0dwlpi1/SG_MAMBA_TO_ABU_ROKOK_%255BFF_ORI_%2526_FF_MAX%255D.zip/file  Gurun https://mediafire.com/file/m3lgo9u0g4jklc6/CONFIGSGMAMBATOGURUN_PASIR%2B_ICON.7z/filedkey=o77ror817y5&r=1873",
+      "badge": "Laris",
+      "salePrice": 5000,
+      "flash": false,
+      "deliverType": "wa",
+      "deliverUrl": ""
     }
   ],
   "customSlots": [
